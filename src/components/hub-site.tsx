@@ -346,7 +346,7 @@ export function HubHome() {
         <div className="mt-9 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           <HomeOffering
             image="/IMG-20261123-WA8701.jpg"
-            alt="Purple hair-care products on a white background"
+            alt="A hair professional braiding a client's hair"
             icon={<Scissors aria-hidden="true" />}
             title="Hair and beauty services"
             description="Explore hair styling, braids, loc care, treatments, nails, make-up and occasion styling through independent practitioners."
@@ -362,7 +362,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA8701.jpg"
-            alt="Purple hair-care products on a white background"
+            alt="A practical hair and beauty workshop"
             icon={<GraduationCap aria-hidden="true" />}
             title="Training and learning"
             description="Explore practical workshops, masterclasses and business learning for the beauty sector."
@@ -370,7 +370,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA0575.jpg"
-            alt="Purple and pink cosmetic serum and cream products on a white background"
+            alt="Beauty professional working with a client"
             icon={<BriefcaseBusiness aria-hidden="true" />}
             title="Business support"
             description="Build stronger business foundations through guidance on planning, pricing, profiles and funding readiness."
@@ -378,7 +378,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA4698.jpg"
-            alt="Purple and pink cosmetic products on a white background"
+            alt="Nail professional providing a beauty service"
             icon={<Palette aria-hidden="true" />}
             title="Branding and creative support"
             description="Clarify your brand, present your work and plan more consistent customer communications."
@@ -386,7 +386,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA8701.jpg"
-            alt="Purple hair-care products on a white background"
+            alt="Beauty professionals learning together"
             icon={<Handshake aria-hidden="true" />}
             title="Mentorship and partnerships"
             description="Explore learning, collaboration and market-access opportunities with relevant partners."
@@ -552,12 +552,7 @@ function HomeOffering({
   return (
     <Link to={to} className="hub-offering-card group">
       <div className="hub-photo-frame">
-        <img
-          src={image}
-          alt={alt}
-          loading="lazy"
-          className={`aspect-[16/10] w-full ${image.startsWith("/IMG-") ? "object-contain" : "object-cover"} transition-transform duration-500 group-hover:scale-[1.03]`}
-        />
+        <img src={image} alt={alt} loading="lazy" className={`aspect-[16/10] w-full ${image.startsWith("/IMG-") ? "object-contain" : "object-cover"} transition-transform duration-500 group-hover:scale-[1.03]`} />
         <span className="hub-photo-title">{title}</span>
       </div>
       <div className="p-5 sm:p-6">
@@ -681,7 +676,7 @@ export function HubPage({
               <img src={page.image} alt={page.imageAlt ?? "Hair and beauty product collection"} className="aspect-[5/4] w-full object-contain" fetchPriority="high" />
             ) : (
               <div className="hub-photo-frame hub-page-photo-frame">
-                <img src={page.image} alt={page.imageAlt ?? page.title} className="aspect-[5/4] w-full object-cover" fetchPriority="high" />
+                <img src={page.image ?? "/images/hub-hero.webp"} alt={page.imageAlt ?? "Hair and beauty professionals at work"} className="aspect-[5/4] w-full object-cover" fetchPriority="high" />
                 <span className="hub-photo-title hub-page-photo-title">{page.title}</span>
               </div>
             )}
@@ -753,12 +748,7 @@ function ImageCard({ item }: { item: HubItem }) {
     <article className="hub-image-card">
       {item.image ? (
         <div className="hub-photo-frame">
-          <img
-            src={item.image}
-            alt={item.imageAlt ?? item.title}
-            loading="lazy"
-            className="aspect-[16/10] w-full object-contain"
-          />
+          <img src={item.image} alt={item.imageAlt ?? item.title} loading="lazy" className="aspect-[16/10] w-full object-cover" />
           <span className="hub-photo-title">{item.title}</span>
         </div>
       ) : null}
