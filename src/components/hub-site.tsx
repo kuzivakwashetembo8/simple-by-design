@@ -66,25 +66,26 @@ const moreNav = [
 ] as const;
 
 export function HubLayout({ children }: { children: ReactNode }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <SiteHeader />
+      <SiteHeader menuOpen={menuOpen} onMenuToggle={() => setMenuOpen((open) => !open)} />
       {children}
       <SiteFooter />
+      <FooterNavigation open={menuOpen} onClose={() => setMenuOpen(false)} />
     </div>
   );
 }
 
-function SiteHeader() {
-  const [menuOpen, setMenuOpen] = useState(false);
-
+function SiteHeader({ menuOpen, onMenuToggle }: { menuOpen: boolean; onMenuToggle: () => void }) {
   return (
     <header className="site-header sticky top-0 z-40 bg-white/95 backdrop-blur">
       <div className="site-container flex min-h-[4.75rem] items-center justify-between gap-4">
-        <Link to="/" className="group flex min-w-0 items-center gap-3" aria-label="Hair & Beauty Creative Hub home" onClick={() => setMenuOpen(false)}>
+        <Link to="/" className="group flex min-w-0 items-center gap-3" aria-label="Hair & Beauty Creative Hub home" onClick={() => { if (menuOpen) onMenuToggle(); }}>
           <span className="grid size-11 shrink-0 place-items-center rounded-[1.1rem_0.65rem_1.1rem_0.65rem] bg-primary text-primary-foreground transition-transform group-hover:-rotate-3">
             <Scissors aria-hidden="true" className="size-5" />
           </span>
@@ -93,29 +94,35 @@ function SiteHeader() {
             <span className="block text-sm text-muted-foreground">Creative Hub</span>
           </span>
         </Link>
-        <Button size="sm" variant="outline" className="more-trigger rounded-[0.55rem_1rem_0.55rem_1rem]" aria-label={menuOpen ? "Close menu" : "More navigation"} aria-expanded={menuOpen} aria-controls="footer-navigation" onClick={() => setMenuOpen((open) => !open)}>
+        <Button size="sm" variant="outline" className="more-trigger rounded-[0.55rem_1rem_0.55rem_1rem]" aria-label={menuOpen ? "Close menu" : "More navigation"} aria-expanded={menuOpen} aria-controls="footer-navigation" onClick={onMenuToggle}>
           {menuOpen ? "Close" : "More"} {menuOpen ? <X aria-hidden="true" className="ml-1 size-4" /> : <ArrowUpRight aria-hidden="true" className="ml-1 size-4" /> }
         </Button>
       </div>
-      {menuOpen ? (
-        <div className="footer-menu-backdrop" onClick={() => setMenuOpen(false)}>
-          <nav id="footer-navigation" className="footer-menu-panel" aria-label="Site navigation" onClick={(event) => event.stopPropagation()}>
-            <div className="flex items-center justify-between gap-4">
-              <p className="eyebrow">Explore the Hub</p>
-              <button type="button" className="footer-menu-close" aria-label="Close navigation" onClick={() => setMenuOpen(false)}><X aria-hidden="true" /></button>
-            </div>
-            <div className="footer-menu-links">
-              {[...primaryNav, ...moreNav, { label: "Contact", to: "/contact" }].map((item) => (
-                <Link key={item.to} to={item.to} onClick={() => setMenuOpen(false)} className="footer-menu-link">{item.label}<ArrowUpRight aria-hidden="true" className="size-4" /></Link>
-              ))}
-            </div>
-            <p className="mt-6 text-xs text-muted-foreground">Hair &amp; Beauty Creative Hub · Belgravia, East London</p>
-          </nav>
-        </div>
-      ) : null}
     </header>
   );
 }
+
+function FooterNavigation({ open, onClose }: { open: boolean; onClose: () => void }) {
+  if (!open) return null;
+
+  return (
+    <div className="footer-menu-backdrop" onClick={onClose}>
+      <nav id="footer-navigation" className="footer-menu-panel" aria-label="Site navigation" onClick={(event) => event.stopPropagation()}>
+        <div className="flex items-center justify-between gap-4">
+          <p className="eyebrow">Explore the Hub</p>
+          <button type="button" className="footer-menu-close" aria-label="Close navigation" onClick={onClose}><X aria-hidden="true" /></button>
+        </div>
+        <div className="footer-menu-links">
+          {[...primaryNav, ...moreNav, { label: "Contact", to: "/contact" }].map((item) => (
+            <Link key={item.to} to={item.to} onClick={onClose} className="footer-menu-link">{item.label}<ArrowUpRight aria-hidden="true" className="size-4" /></Link>
+          ))}
+        </div>
+        <p className="mt-6 text-xs text-muted-foreground">Hair &amp; Beauty Creative Hub · Belgravia, East London</p>
+      </nav>
+    </div>
+  );
+}
+
 function SiteFooter() {
   const settings = useHubSettings();
   const contact = contactLinks(settings);
