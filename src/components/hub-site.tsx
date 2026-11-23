@@ -306,8 +306,8 @@ export function HubHome() {
 
           <figure className="hub-hero-visual relative">
             <img
-              src="/IMG-20261123-WA0575.jpg"
-              alt="Purple and pink serum and cream cosmetic products on a white background"
+              src="/Hair%20%26%20Beauty%20Purple%20Gold%20Collection-1.png"
+              alt="Hair and beauty product collection presented in purple and gold packaging"
               className="hub-hero-image aspect-[5/4] w-full object-contain md:aspect-[4/3]"
               fetchPriority="high"
             />
@@ -353,8 +353,8 @@ export function HubHome() {
             to="/services"
           />
           <HomeOffering
-            image="/IMG-20261123-WA3158.jpg"
-            alt="Purple salon chair with floating styling tools on a white background"
+            image="/images/shared-salon.webp"
+            alt="Shared salon styling stations and mirrors"
             icon={<Store aria-hidden="true" />}
             title="Workstation rental"
             description="Run your own brand in a shared salon environment, with daily, weekly and monthly rental options."
@@ -556,7 +556,7 @@ function HomeOffering({
           src={image}
           alt={alt}
           loading="lazy"
-          className="aspect-[16/10] w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+          className={`aspect-[16/10] w-full ${image.startsWith("/IMG-") ? "object-contain" : "object-cover"} transition-transform duration-500 group-hover:scale-[1.03]`}
         />
         <span className="hub-photo-title">{title}</span>
       </div>
@@ -669,18 +669,21 @@ export function HubPage({
             className={
               page.model
                 ? "hub-page-visual hub-page-model-visual"
-                : "hub-page-visual hub-page-product-visual"
+                : page.image?.includes("Elegant%20Pink%20and%20Gold") ||
+                    page.image?.includes("Luxury%20Purple%20and%20Gold")
+                  ? "hub-page-visual hub-page-product-visual"
+                  : "hub-page-visual"
             }
           >
             {page.model ? (
               <BeautyModelViewer src={page.model} alt={page.modelAlt ?? page.imageAlt ?? page.title} />
+            ) : page.image?.includes("Elegant%20Pink%20and%20Gold") || page.image?.includes("Luxury%20Purple%20and%20Gold") ? (
+              <img src={page.image} alt={page.imageAlt ?? "Hair and beauty product collection"} className="aspect-[5/4] w-full object-contain" fetchPriority="high" />
             ) : (
-              <img
-                src={page.image ?? "/IMG-20261123-WA0575.jpg"}
-                alt={page.imageAlt ?? "Hair and beauty product collection"}
-                className="aspect-[5/4] w-full object-contain"
-                fetchPriority="high"
-              />
+              <div className="hub-photo-frame hub-page-photo-frame">
+                <img src={page.image} alt={page.imageAlt ?? page.title} className="aspect-[5/4] w-full object-cover" fetchPriority="high" />
+                <span className="hub-photo-title hub-page-photo-title">{page.title}</span>
+              </div>
             )}
             <figcaption className="flex items-center justify-between gap-3 border-t border-border bg-white px-4 py-3 text-xs text-muted-foreground">
               <span>Hair &amp; Beauty Creative Hub</span>
