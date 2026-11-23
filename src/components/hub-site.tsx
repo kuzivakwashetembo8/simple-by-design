@@ -593,6 +593,18 @@ function BeautyModelViewer({ src, alt }: { src: string; alt: string }) {
       script.dataset.beautyModelViewer = "true";
       document.head.appendChild(script);
     }
+
+    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const viewer = document.querySelectorAll("model-viewer");
+    const syncMotionPreference = () => {
+      viewer.forEach((element) => {
+        if (motionPreference.matches) element.removeAttribute("auto-rotate");
+        else element.setAttribute("auto-rotate", "");
+      });
+    };
+    syncMotionPreference();
+    motionPreference.addEventListener("change", syncMotionPreference);
+    return () => motionPreference.removeEventListener("change", syncMotionPreference);
   }, []);
 
   return (
