@@ -149,7 +149,8 @@ export const hubPages: Record<PageKey, HubPageContent> = {
         description:
           "Colour and relaxing services, with consultation about hair condition, desired results and appropriate aftercare.",
         image: "/IMG-20261123-WA3158.jpg",
-        imageAlt: "Purple salon chair with floating combs and styling products on a white background",
+        imageAlt:
+          "Purple salon chair with floating combs and styling products on a white background",
       },
       {
         title: "Locs and maintenance",
