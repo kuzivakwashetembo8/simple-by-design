@@ -29,6 +29,7 @@ export type HubPageContent = {
   image?: string;
   imageAlt?: string;
   model?: string;
+  modelAlt?: string;
   layout: "editorial" | "gallery" | "grid" | "pricing" | "list" | "faq" | "contact";
   items?: HubItem[];
   faqs?: { question: string; answer: string }[];
@@ -189,6 +190,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     image: "/images/shared-salon.webp",
     imageAlt: "Shared salon floor with styling chairs, mirrors and workstations",
     model: "/lipstick.glb",
+    modelAlt: "A rotating 3D lipstick product model",
     layout: "pricing",
     items: [
       {
@@ -238,6 +240,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     image: "/images/training-workshop.webp",
     imageAlt: "A practical learning session in a hair and beauty workspace",
     model: "/nail-polish.glb",
+    modelAlt: "A rotating 3D nail polish bottle model",
     layout: "editorial",
     items: [
       {
