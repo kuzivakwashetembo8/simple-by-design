@@ -135,43 +135,42 @@ export const hubPages: Record<PageKey, HubPageContent> = {
         description:
           "Braids, twists, cornrows and other protective styles, with a consultation about the look and care routine you want.",
         image: "/IMG-20261123-WA8701.jpg",
-        imageAlt: "Purple hair-care serum and treatment products on a white background",
+        imageAlt: "Close view of a braiding session",
       },
       {
         title: "Styling, washing and treatments",
         description:
           "Hair styling, washing, treatments and everyday hair-care services, based on your hair needs and the practitioner's offering.",
         image: "/IMG-20261123-WA0575.jpg",
-        imageAlt: "Purple cosmetic serum and cream products on a white background",
+        imageAlt: "Hair professional working with a client",
       },
       {
         title: "Colouring and relaxing",
         description:
           "Colour and relaxing services, with consultation about hair condition, desired results and appropriate aftercare.",
-        image: "/IMG-20261123-WA3158.jpg",
-        imageAlt:
-          "Purple salon chair with floating combs and styling products on a white background",
+        image: "/images/shared-salon.webp",
+        imageAlt: "Professional salon workspace",
       },
       {
         title: "Locs and maintenance",
         description:
           "Dreadlock styling and maintenance, plus undoing or unplaiting services where a practitioner offers them.",
         image: "/IMG-20261123-WA0575.jpg",
-        imageAlt: "Purple and pink skincare products on a white background",
+        imageAlt: "Hair styling in progress",
       },
       {
         title: "Nails and make-up",
         description:
           "Nail services and make-up for everyday wear, celebrations, photographs and special occasions.",
         image: "/IMG-20261123-WA4698.jpg",
-        imageAlt: "Purple and pink cosmetic products on a white background",
+        imageAlt: "Nail professional working on a client's nails",
       },
       {
         title: "Bridal and occasion styling",
         description:
           "Hairstyles for bridal events, graduations, matric balls, engagements and other important occasions.",
         image: "/IMG-20261123-WA8701.jpg",
-        imageAlt: "Purple hair-care products on a white background",
+        imageAlt: "Beauty professionals preparing a client",
       },
     ],
     ctaLabel: "Enquire about a service",
@@ -239,7 +238,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionText:
       "The Hub aims to create opportunities for practical workshops, masterclasses and business learning. Topics may include hair preparation and relaxing, styling, cutting, hair and scalp care, hygiene, customer service, salon management, pricing, record-keeping, compliance and customer relationships. Specific sessions, facilitators, dates and entry requirements are confirmed before enrolment.",
     image: "/IMG-20261123-WA8701.jpg",
-    imageAlt: "Purple hair-care products on a white background",
+    imageAlt: "A practical learning session in a hair and beauty workspace",
     model: "/nail-polish.glb",
     modelAlt: "A rotating 3D nail polish bottle model",
     layout: "editorial",
@@ -290,8 +289,8 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Practical guidance for the next business step.",
     sectionText:
       "Business support is shaped around the needs of each practitioner. The Hub can provide guidance and help people understand where to seek further assistance; it does not replace professional legal, tax, accounting or regulatory advice.",
-    image: "/IMG-20261123-WA3158.jpg",
-    imageAlt: "Professional salon chair and styling tools on a white background",
+    image: "/images/shared-salon.webp",
+    imageAlt: "A professional shared salon workspace",
     layout: "grid",
     items: [
       {
@@ -343,7 +342,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionText:
       "A clear brand helps customers understand what you offer and what makes your work distinct. The Hub can help practitioners shape their positioning, present their services and plan more consistent communications. The scope of each project is agreed before work begins.",
     image: "/IMG-20261123-WA8701.jpg",
-    imageAlt: "Purple hair-care products on a white background",
+    imageAlt: "A beauty professional creating a detailed hairstyle",
     layout: "grid",
     items: [
       {
@@ -392,7 +391,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionText:
       "The Hub aims to connect practitioners with people, spaces and experiences that can support professional development. Depending on partner arrangements, this may include mentorship, exhibitions, pop-up markets, product demonstrations, industry discussions, event styling and referrals to suitable employment or workplace-experience opportunities.",
     image: "/IMG-20261123-WA8701.jpg",
-    imageAlt: "Purple hair-care products on a white background",
+    imageAlt: "Beauty professionals learning and sharing ideas",
     layout: "grid",
     items: [
       {
@@ -442,7 +441,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionText:
       "The Hub welcomes conversations with training institutions, beauty-product brands, businesses, development agencies and relevant organisations or individuals. Partnership ideas can be shaped around practical learning, enterprise development and access to wider networks.",
     image: "/IMG-20261123-WA8701.jpg",
-    imageAlt: "Purple hair-care products on a white background",
+    imageAlt: "A collaborative training session in a beauty workspace",
     layout: "grid",
     items: [
       {
@@ -490,8 +489,8 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Practical support for safer workplaces.",
     sectionText:
       "The Hub offers health and safety support for salon and beauty-work environments. The scope may include identifying common workplace risks, improving hygiene routines, preparing practical checklists and sourcing suitable safety equipment. Requirements differ by workplace and activity; specific legal duties should be confirmed with an appropriately qualified adviser or relevant authority.",
-    image: "/IMG-20261123-WA3158.jpg",
-    imageAlt: "Purple salon chair with floating styling tools on a white background",
+    image: "/images/shared-salon.webp",
+    imageAlt: "Clean and organised salon workstations",
     layout: "list",
     items: [
       {
@@ -583,7 +582,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionText:
       "Contact the Hub about hair and beauty services, workstation rental, training, business development, branding, mentorship, health and safety or a potential partnership.",
     image: "/IMG-20261123-WA0575.jpg",
-    imageAlt: "Purple and pink cosmetic serum and cream products on a white background",
+    imageAlt: "Hair and beauty professional at work",
     layout: "contact",
     ctaLabel: "Contact the Hub",
     ctaText: "The Hub is open Monday to Saturday, 08:00–18:00, and closed on Sundays.",
