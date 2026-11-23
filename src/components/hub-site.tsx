@@ -552,7 +552,7 @@ function HomeOffering({
   return (
     <Link to={to} className="hub-offering-card group">
       <div className="hub-photo-frame">
-        <img src={image} alt={alt} loading="lazy" className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+        <img src={image} alt={alt} loading="lazy" className="aspect-[16/10] w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]" />
         <span className="hub-photo-title">{title}</span>
       </div>
       <div className="p-5 sm:p-6">
@@ -660,25 +660,16 @@ export function HubPage({
               {page.description}
             </p>
           </div>
-          <figure
-            className={
-              page.model
-                ? "hub-page-visual hub-page-model-visual"
-                : page.image?.includes("Elegant%20Pink%20and%20Gold") ||
-                    page.image?.includes("Luxury%20Purple%20and%20Gold")
-                  ? "hub-page-visual hub-page-product-visual"
-                  : "hub-page-visual"
-            }
-          >
+          <figure className={page.model ? "hub-page-visual hub-page-model-visual" : "hub-page-visual hub-page-product-visual"}>
             {page.model ? (
               <BeautyModelViewer src={page.model} alt={page.modelAlt ?? page.imageAlt ?? page.title} />
-            ) : page.image?.includes("Elegant%20Pink%20and%20Gold") || page.image?.includes("Luxury%20Purple%20and%20Gold") ? (
-              <img src={page.image} alt={page.imageAlt ?? "Hair and beauty product collection"} className="aspect-[5/4] w-full object-contain" fetchPriority="high" />
             ) : (
-              <div className="hub-photo-frame hub-page-photo-frame">
-                <img src={page.image ?? "/IMG-20261123-WA0575.jpg"} alt={page.imageAlt ?? "Hair and beauty professionals at work"} className="aspect-[5/4] w-full object-contain" fetchPriority="high" />
-                <span className="hub-photo-title hub-page-photo-title">{page.title}</span>
-              </div>
+              <img
+                src={page.image ?? "/IMG-20261123-WA0575.jpg"}
+                alt={page.imageAlt ?? "Hair and beauty product collection"}
+                className="aspect-[5/4] w-full object-contain"
+                fetchPriority="high"
+              />
             )}
             <figcaption className="flex items-center justify-between gap-3 border-t border-border bg-white px-4 py-3 text-xs text-muted-foreground">
               <span>Hair &amp; Beauty Creative Hub</span>
