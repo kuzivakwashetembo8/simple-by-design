@@ -94,7 +94,7 @@ function SiteHeader() {
           </span>
         </Link>
         <Button size="sm" variant="outline" className="more-trigger rounded-[0.55rem_1rem_0.55rem_1rem]" aria-label={menuOpen ? "Close menu" : "More navigation"} aria-expanded={menuOpen} aria-controls="footer-navigation" onClick={() => setMenuOpen((open) => !open)}>
-          {menuOpen ? "Close" : "More"} {menuOpen ? <X aria-hidden="true" className="ml-1 size-4" /> : <Menu aria-hidden="true" className="ml-1 size-4" />}
+          {menuOpen ? "Close" : "More"} {menuOpen ? <X aria-hidden="true" className="ml-1 size-4" /> : <ArrowUpRight aria-hidden="true" className="ml-1 size-4" /> }
         </Button>
       </div>
       {menuOpen ? (
