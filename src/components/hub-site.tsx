@@ -671,7 +671,7 @@ export function HubPage({
             }
           >
             {page.model ? (
-              <BeautyModelViewer src={page.model} alt={page.imageAlt ?? page.title} />
+              <BeautyModelViewer src={page.model} alt={page.modelAlt ?? page.imageAlt ?? page.title} />
             ) : page.image?.includes("Elegant%20Pink%20and%20Gold") || page.image?.includes("Luxury%20Purple%20and%20Gold") ? (
               <img src={page.image} alt={page.imageAlt ?? "Hair and beauty product collection"} className="aspect-[5/4] w-full object-contain" fetchPriority="high" />
             ) : (
