@@ -441,7 +441,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionText:
       "The Hub welcomes conversations with training institutions, beauty-product brands, businesses, development agencies and relevant organisations or individuals. Partnership ideas can be shaped around practical learning, enterprise development and access to wider networks.",
     image: "/IMG-20261123-WA8701.jpg",
-    imageAlt: "A collaborative training session in a beauty workspace",
+    imageAlt: "Purple hair-care products on a white background",
     layout: "grid",
     items: [
       {
@@ -490,7 +490,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionText:
       "The Hub offers health and safety support for salon and beauty-work environments. The scope may include identifying common workplace risks, improving hygiene routines, preparing practical checklists and sourcing suitable safety equipment. Requirements differ by workplace and activity; specific legal duties should be confirmed with an appropriately qualified adviser or relevant authority.",
     image: "/IMG-20261123-WA3158.jpg",
-    imageAlt: "Clean and organised salon workstations",
+    imageAlt: "Purple salon chair with floating styling tools on a white background",
     layout: "list",
     items: [
       {
@@ -582,7 +582,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionText:
       "Contact the Hub about hair and beauty services, workstation rental, training, business development, branding, mentorship, health and safety or a potential partnership.",
     image: "/IMG-20261123-WA0575.jpg",
-    imageAlt: "Hair and beauty professional at work",
+    imageAlt: "Purple and pink cosmetic serum and cream products on a white background",
     layout: "contact",
     ctaLabel: "Contact the Hub",
     ctaText: "The Hub is open Monday to Saturday, 08:00–18:00, and closed on Sundays.",
