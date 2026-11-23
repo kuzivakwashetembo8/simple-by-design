@@ -306,7 +306,7 @@ export function HubHome() {
 
           <figure className="hub-hero-visual relative">
             <img
-              src="/Hair%20%26%20Beauty%20Purple%20Gold%20Collection-1.png"
+              src="/IMG-20261123-WA0575.jpg"
               alt="Hair and beauty product collection presented in purple and gold packaging"
               className="hub-hero-image aspect-[5/4] w-full object-contain md:aspect-[4/3]"
               fetchPriority="high"
@@ -345,7 +345,7 @@ export function HubHome() {
         />
         <div className="mt-9 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           <HomeOffering
-            image="/images/braiding-session.webp"
+            image="/IMG-20261123-WA8701.jpg"
             alt="A hair professional braiding a client's hair"
             icon={<Scissors aria-hidden="true" />}
             title="Hair and beauty services"
@@ -353,7 +353,7 @@ export function HubHome() {
             to="/services"
           />
           <HomeOffering
-            image="/images/shared-salon.webp"
+            image="/IMG-20261123-WA3158.jpg"
             alt="Shared salon styling stations and mirrors"
             icon={<Store aria-hidden="true" />}
             title="Workstation rental"
@@ -361,7 +361,7 @@ export function HubHome() {
             to="/workstations"
           />
           <HomeOffering
-            image="/images/training-workshop.webp"
+            image="/IMG-20261123-WA8701.jpg"
             alt="A practical hair and beauty workshop"
             icon={<GraduationCap aria-hidden="true" />}
             title="Training and learning"
@@ -369,7 +369,7 @@ export function HubHome() {
             to="/training"
           />
           <HomeOffering
-            image="/images/hub-hero.webp"
+            image="/IMG-20261123-WA0575.jpg"
             alt="Beauty professional working with a client"
             icon={<BriefcaseBusiness aria-hidden="true" />}
             title="Business support"
@@ -377,7 +377,7 @@ export function HubHome() {
             to="/business-support"
           />
           <HomeOffering
-            image="/images/nail-artistry.webp"
+            image="/IMG-20261123-WA4698.jpg"
             alt="Nail professional providing a beauty service"
             icon={<Palette aria-hidden="true" />}
             title="Branding and creative support"
@@ -385,7 +385,7 @@ export function HubHome() {
             to="/branding"
           />
           <HomeOffering
-            image="/images/training-workshop.webp"
+            image="/IMG-20261123-WA8701.jpg"
             alt="Beauty professionals learning together"
             icon={<Handshake aria-hidden="true" />}
             title="Mentorship and partnerships"
@@ -676,7 +676,7 @@ export function HubPage({
               <img src={page.image} alt={page.imageAlt ?? "Hair and beauty product collection"} className="aspect-[5/4] w-full object-contain" fetchPriority="high" />
             ) : (
               <div className="hub-photo-frame hub-page-photo-frame">
-                <img src={page.image ?? "/images/hub-hero.webp"} alt={page.imageAlt ?? "Hair and beauty professionals at work"} className="aspect-[5/4] w-full object-cover" fetchPriority="high" />
+                <img src={page.image ?? "/IMG-20261123-WA0575.jpg"} alt={page.imageAlt ?? "Hair and beauty professionals at work"} className="aspect-[5/4] w-full object-contain" fetchPriority="high" />
                 <span className="hub-photo-title hub-page-photo-title">{page.title}</span>
               </div>
             )}
@@ -748,7 +748,7 @@ function ImageCard({ item }: { item: HubItem }) {
     <article className="hub-image-card">
       {item.image ? (
         <div className="hub-photo-frame">
-          <img src={item.image} alt={item.imageAlt ?? item.title} loading="lazy" className="aspect-[16/10] w-full object-cover" />
+          <img src={item.image} alt={item.imageAlt ?? item.title} loading="lazy" className="aspect-[16/10] w-full object-contain" />
           <span className="hub-photo-title">{item.title}</span>
         </div>
       ) : null}
