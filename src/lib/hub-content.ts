@@ -28,6 +28,7 @@ export type HubPageContent = {
   sectionText: string;
   image?: string;
   imageAlt?: string;
+  model?: string;
   layout: "editorial" | "gallery" | "grid" | "pricing" | "list" | "faq" | "contact";
   items?: HubItem[];
   faqs?: { question: string; answer: string }[];
@@ -187,6 +188,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
       "The Hub has capacity for 15 workstations. Rent a place to serve your clients in a managed shared-salon environment while continuing to operate under your own business name. Rental is subject to availability and a workstation agreement; submitting an enquiry does not reserve or allocate a station.",
     image: "/images/shared-salon.webp",
     imageAlt: "Shared salon floor with styling chairs, mirrors and workstations",
+    model: "/lipstick.glb",
     layout: "pricing",
     items: [
       {
@@ -235,6 +237,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
       "The Hub aims to create opportunities for practical workshops, masterclasses and business learning. Topics may include hair preparation and relaxing, styling, cutting, hair and scalp care, hygiene, customer service, salon management, pricing, record-keeping, compliance and customer relationships. Specific sessions, facilitators, dates and entry requirements are confirmed before enrolment.",
     image: "/images/training-workshop.webp",
     imageAlt: "A practical learning session in a hair and beauty workspace",
+    model: "/nail-polish.glb",
     layout: "editorial",
     items: [
       {
