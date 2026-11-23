@@ -307,7 +307,7 @@ export function HubHome() {
           <figure className="hub-hero-visual relative">
             <img
               src="/IMG-20261123-WA0575.jpg"
-              alt="Hair and beauty product collection presented in purple and gold packaging"
+              alt="Purple and pink serum and cream cosmetic products on a white background"
               className="hub-hero-image aspect-[5/4] w-full object-contain md:aspect-[4/3]"
               fetchPriority="high"
             />
@@ -346,7 +346,7 @@ export function HubHome() {
         <div className="mt-9 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           <HomeOffering
             image="/IMG-20261123-WA8701.jpg"
-            alt="A hair professional braiding a client's hair"
+            alt="Purple hair-care products on a white background"
             icon={<Scissors aria-hidden="true" />}
             title="Hair and beauty services"
             description="Explore hair styling, braids, loc care, treatments, nails, make-up and occasion styling through independent practitioners."
@@ -354,7 +354,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA3158.jpg"
-            alt="Shared salon styling stations and mirrors"
+            alt="Purple salon chair with floating styling tools on a white background"
             icon={<Store aria-hidden="true" />}
             title="Workstation rental"
             description="Run your own brand in a shared salon environment, with daily, weekly and monthly rental options."
@@ -362,7 +362,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA8701.jpg"
-            alt="A practical hair and beauty workshop"
+            alt="Purple hair-care products on a white background"
             icon={<GraduationCap aria-hidden="true" />}
             title="Training and learning"
             description="Explore practical workshops, masterclasses and business learning for the beauty sector."
@@ -370,7 +370,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA0575.jpg"
-            alt="Beauty professional working with a client"
+            alt="Purple and pink cosmetic serum and cream products on a white background"
             icon={<BriefcaseBusiness aria-hidden="true" />}
             title="Business support"
             description="Build stronger business foundations through guidance on planning, pricing, profiles and funding readiness."
@@ -378,7 +378,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA4698.jpg"
-            alt="Nail professional providing a beauty service"
+            alt="Purple and pink cosmetic products on a white background"
             icon={<Palette aria-hidden="true" />}
             title="Branding and creative support"
             description="Clarify your brand, present your work and plan more consistent customer communications."
@@ -386,7 +386,7 @@ export function HubHome() {
           />
           <HomeOffering
             image="/IMG-20261123-WA8701.jpg"
-            alt="Beauty professionals learning together"
+            alt="Purple hair-care products on a white background"
             icon={<Handshake aria-hidden="true" />}
             title="Mentorship and partnerships"
             description="Explore learning, collaboration and market-access opportunities with relevant partners."
