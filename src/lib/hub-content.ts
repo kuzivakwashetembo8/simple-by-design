@@ -77,7 +77,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Beauty skill deserves room to grow.",
     sectionText:
       "Hair & Beauty Creative Hub is a shared salon and business-development space operated by Ngebe Holdings (Pty) Ltd. It responds to a familiar challenge for independent beauty professionals: good technical skill is only one part of building a sustainable business. Access to suitable workspace, equipment, business guidance, networks and customers can be just as important. The Hub brings these areas together in one place so practitioners can focus on their craft while exploring the next step in their business.",
-    image: "/Elegant%20Pink%20and%20Gold%20Makeup%20Set-2.png",
+    image: "/IMG-20261123-WA0575.jpg",
     imageAlt: "Elegant pink and gold makeup product collection",
     layout: "editorial",
     items: [
@@ -126,7 +126,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Care, craft and personal style.",
     sectionText:
       "The Hub helps customers connect with suitable independent hair and beauty practitioners who work from the shared salon. Practitioners operate independently; the Hub does not represent every practitioner as an employee or claim to perform every service itself. Tell us what you need and your preferred date so we can help direct your enquiry. The practitioner will confirm their availability, service details and price.",
-    image: "/Luxury%20Purple%20and%20Gold%20Lipstick%20Duo-3.png",
+    image: "/IMG-20261123-WA4698.jpg",
     imageAlt: "Luxury purple and gold lipstick duo product image",
     layout: "gallery",
     items: [
@@ -134,42 +134,42 @@ export const hubPages: Record<PageKey, HubPageContent> = {
         title: "Braids and protective styling",
         description:
           "Braids, twists, cornrows and other protective styles, with a consultation about the look and care routine you want.",
-        image: "/images/braiding-session.webp",
+        image: "/IMG-20261123-WA8701.jpg",
         imageAlt: "Close view of a braiding session",
       },
       {
         title: "Styling, washing and treatments",
         description:
           "Hair styling, washing, treatments and everyday hair-care services, based on your hair needs and the practitioner's offering.",
-        image: "/images/hub-hero.webp",
+        image: "/IMG-20261123-WA0575.jpg",
         imageAlt: "Hair professional working with a client",
       },
       {
         title: "Colouring and relaxing",
         description:
           "Colour and relaxing services, with consultation about hair condition, desired results and appropriate aftercare.",
-        image: "/images/shared-salon.webp",
+        image: "/IMG-20261123-WA3158.jpg",
         imageAlt: "Professional salon workspace",
       },
       {
         title: "Locs and maintenance",
         description:
           "Dreadlock styling and maintenance, plus undoing or unplaiting services where a practitioner offers them.",
-        image: "/images/hub-hero.webp",
+        image: "/IMG-20261123-WA0575.jpg",
         imageAlt: "Hair styling in progress",
       },
       {
         title: "Nails and make-up",
         description:
           "Nail services and make-up for everyday wear, celebrations, photographs and special occasions.",
-        image: "/images/nail-artistry.webp",
+        image: "/IMG-20261123-WA4698.jpg",
         imageAlt: "Nail professional working on a client's nails",
       },
       {
         title: "Bridal and occasion styling",
         description:
           "Hairstyles for bridal events, graduations, matric balls, engagements and other important occasions.",
-        image: "/images/training-workshop.webp",
+        image: "/IMG-20261123-WA8701.jpg",
         imageAlt: "Beauty professionals preparing a client",
       },
     ],
@@ -187,7 +187,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "A professional base for your independent business.",
     sectionText:
       "The Hub has capacity for 15 workstations. Rent a place to serve your clients in a managed shared-salon environment while continuing to operate under your own business name. Rental is subject to availability and a workstation agreement; submitting an enquiry does not reserve or allocate a station.",
-    image: "/images/shared-salon.webp",
+    image: "/IMG-20261123-WA3158.jpg",
     imageAlt: "Shared salon floor with styling chairs, mirrors and workstations",
     model: "/lipstick.glb",
     modelAlt: "A rotating 3D lipstick product model",
@@ -237,7 +237,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Learning that connects technique with professional practice.",
     sectionText:
       "The Hub aims to create opportunities for practical workshops, masterclasses and business learning. Topics may include hair preparation and relaxing, styling, cutting, hair and scalp care, hygiene, customer service, salon management, pricing, record-keeping, compliance and customer relationships. Specific sessions, facilitators, dates and entry requirements are confirmed before enrolment.",
-    image: "/images/training-workshop.webp",
+    image: "/IMG-20261123-WA8701.jpg",
     imageAlt: "A practical learning session in a hair and beauty workspace",
     model: "/nail-polish.glb",
     modelAlt: "A rotating 3D nail polish bottle model",
@@ -289,7 +289,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Practical guidance for the next business step.",
     sectionText:
       "Business support is shaped around the needs of each practitioner. The Hub can provide guidance and help people understand where to seek further assistance; it does not replace professional legal, tax, accounting or regulatory advice.",
-    image: "/images/shared-salon.webp",
+    image: "/IMG-20261123-WA3158.jpg",
     imageAlt: "A professional shared salon workspace",
     layout: "grid",
     items: [
@@ -341,7 +341,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Present your work with clarity and purpose.",
     sectionText:
       "A clear brand helps customers understand what you offer and what makes your work distinct. The Hub can help practitioners shape their positioning, present their services and plan more consistent communications. The scope of each project is agreed before work begins.",
-    image: "/images/braiding-session.webp",
+    image: "/IMG-20261123-WA8701.jpg",
     imageAlt: "A beauty professional creating a detailed hairstyle",
     layout: "grid",
     items: [
@@ -390,7 +390,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Learn, participate and build useful connections.",
     sectionText:
       "The Hub aims to connect practitioners with people, spaces and experiences that can support professional development. Depending on partner arrangements, this may include mentorship, exhibitions, pop-up markets, product demonstrations, industry discussions, event styling and referrals to suitable employment or workplace-experience opportunities.",
-    image: "/images/training-workshop.webp",
+    image: "/IMG-20261123-WA8701.jpg",
     imageAlt: "Beauty professionals learning and sharing ideas",
     layout: "grid",
     items: [
@@ -440,7 +440,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Bring expertise, resources and opportunity together.",
     sectionText:
       "The Hub welcomes conversations with training institutions, beauty-product brands, businesses, development agencies and relevant organisations or individuals. Partnership ideas can be shaped around practical learning, enterprise development and access to wider networks.",
-    image: "/images/training-workshop.webp",
+    image: "/IMG-20261123-WA8701.jpg",
     imageAlt: "A collaborative training session in a beauty workspace",
     layout: "grid",
     items: [
@@ -489,7 +489,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Practical support for safer workplaces.",
     sectionText:
       "The Hub offers health and safety support for salon and beauty-work environments. The scope may include identifying common workplace risks, improving hygiene routines, preparing practical checklists and sourcing suitable safety equipment. Requirements differ by workplace and activity; specific legal duties should be confirmed with an appropriately qualified adviser or relevant authority.",
-    image: "/images/shared-salon.webp",
+    image: "/IMG-20261123-WA3158.jpg",
     imageAlt: "Clean and organised salon workstations",
     layout: "list",
     items: [
@@ -581,7 +581,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Start with a conversation.",
     sectionText:
       "Contact the Hub about hair and beauty services, workstation rental, training, business development, branding, mentorship, health and safety or a potential partnership.",
-    image: "/images/hub-hero.webp",
+    image: "/IMG-20261123-WA0575.jpg",
     imageAlt: "Hair and beauty professional at work",
     layout: "contact",
     ctaLabel: "Contact the Hub",
