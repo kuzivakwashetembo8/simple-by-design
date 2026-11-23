@@ -552,7 +552,12 @@ function HomeOffering({
   return (
     <Link to={to} className="hub-offering-card group">
       <div className="hub-photo-frame">
-        <img src={image} alt={alt} loading="lazy" className="aspect-[16/10] w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]" />
+        <img
+          src={image}
+          alt={alt}
+          loading="lazy"
+          className="aspect-[16/10] w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+        />
         <span className="hub-photo-title">{title}</span>
       </div>
       <div className="p-5 sm:p-6">
@@ -660,7 +665,13 @@ export function HubPage({
               {page.description}
             </p>
           </div>
-          <figure className={page.model ? "hub-page-visual hub-page-model-visual" : "hub-page-visual hub-page-product-visual"}>
+          <figure
+            className={
+              page.model
+                ? "hub-page-visual hub-page-model-visual"
+                : "hub-page-visual hub-page-product-visual"
+            }
+          >
             {page.model ? (
               <BeautyModelViewer src={page.model} alt={page.modelAlt ?? page.imageAlt ?? page.title} />
             ) : (
@@ -739,7 +750,12 @@ function ImageCard({ item }: { item: HubItem }) {
     <article className="hub-image-card">
       {item.image ? (
         <div className="hub-photo-frame">
-          <img src={item.image} alt={item.imageAlt ?? item.title} loading="lazy" className="aspect-[16/10] w-full object-contain" />
+          <img
+            src={item.image}
+            alt={item.imageAlt ?? item.title}
+            loading="lazy"
+            className="aspect-[16/10] w-full object-contain"
+          />
           <span className="hub-photo-title">{item.title}</span>
         </div>
       ) : null}
