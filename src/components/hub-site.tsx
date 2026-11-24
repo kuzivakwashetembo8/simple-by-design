@@ -13,6 +13,11 @@ import {
   Sparkles,
   Store,
   X,
+  Scissors,
+  Droplets,
+  Palette,
+  Hand,
+  Crown,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -275,6 +280,7 @@ export function HubPage({
   const page = hubPages[pageKey];
 
   if (pageKey === "about") return <AboutPageContent page={page} />;
+  if (pageKey === "services") return <ServicesPageContent page={page} />;
 
   return (
     <main id="main-content">
@@ -309,6 +315,93 @@ export function HubPage({
       {page.notice ? <NoticePanel notice={page.notice} /> : null}
       {page.ctaLabel && page.ctaText ? (
         <PageCallToAction pageKey={pageKey} label={page.ctaLabel} text={page.ctaText} />
+      ) : null}
+    </main>
+  );
+}
+
+type ServiceModalState = { kind: "details" | "request"; service: HubItem; serviceCategory: string } | null;
+
+const serviceIcons = [Scissors, Droplets, Palette, Sparkles, Hand, Crown];
+const serviceCategories = [
+  "Braids, twists and cornrows",
+  "Washing, treatments and hair care",
+  "Colouring and relaxing",
+  "Dreadlocks and maintenance",
+  "Nails",
+  "Bridal, graduation, matric ball or engagement styling",
+];
+
+function ServicesPageContent({ page }: { page: (typeof hubPages)[PageKey] }) {
+  const [modal, setModal] = useState<ServiceModalState>(null);
+
+  useEffect(() => {
+    if (!modal) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setModal(null);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [modal]);
+
+  const services = page.items ?? [];
+
+  return (
+    <main id="main-content" className="hub-services-page">
+      <section className="site-container hub-services-intro section-space">
+        <p className="eyebrow">{page.eyebrow}</p>
+        <h1 className="display-title gradient-text">{page.title}</h1>
+        <p className="mt-5 max-w-3xl text-base leading-8 text-muted-foreground">{page.sectionText}</p>
+      </section>
+
+      <section className="hub-services-grid-section" aria-label="Available hair and beauty services">
+        <div className="site-container section-space pt-0">
+          <div className="hub-services-grid">
+            {services.map((service, index) => {
+              const Icon = serviceIcons[index] ?? Sparkles;
+              const serviceCategory = serviceCategories[index] ?? "Other hair or beauty service";
+              return (
+                <article className="hub-service-card" key={service.title}>
+                  <span className="hub-service-icon"><Icon aria-hidden="true" /></span>
+                  <h2>{service.title}</h2>
+                  <p>{service.description}</p>
+                  <div className="hub-service-card-actions">
+                    <Button type="button" variant="outline" onClick={() => setModal({ kind: "details", service, serviceCategory })}>Learn more</Button>
+                    <Button type="button" onClick={() => setModal({ kind: "request", service, serviceCategory })}>Request</Button>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="site-container hub-services-note">
+        <p>Services are provided by independent practitioners. Availability, service details and pricing are confirmed directly with the practitioner.</p>
+      </section>
+
+      {modal ? (
+        <div className="hub-service-modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) setModal(null); }}>
+          <section className="hub-service-modal" role="dialog" aria-modal="true" aria-labelledby="hub-service-modal-title">
+            <button type="button" className="hub-service-modal-close" onClick={() => setModal(null)} aria-label="Close dialog"><X aria-hidden="true" /></button>
+            {modal.kind === "details" ? (
+              <div className="hub-service-modal-copy">
+                <p className="eyebrow">Hair and beauty service</p>
+                <h2 id="hub-service-modal-title">{modal.service.title}</h2>
+                <p>{modal.service.description}</p>
+                <p>Tell us what result you have in mind and your preferred date. The relevant independent practitioner will confirm suitability, availability and pricing.</p>
+                <Button type="button" onClick={() => setModal({ ...modal, kind: "request" })}>Request this service</Button>
+              </div>
+            ) : (
+              <div className="hub-service-modal-form">
+                <p className="eyebrow">Service request</p>
+                <h2 id="hub-service-modal-title">Request: {modal.service.title}</h2>
+                <p className="mb-5 text-sm leading-6 text-muted-foreground">Your service selection is prefilled. Submit your details and the Hub will follow up using the existing enquiry process.</p>
+                <EnquiryForm key={modal.serviceCategory} initialType="service" initialServiceCategory={modal.serviceCategory} />
+              </div>
+            )}
+          </section>
+        </div>
       ) : null}
     </main>
   );
