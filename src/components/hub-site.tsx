@@ -284,15 +284,15 @@ export function HubPage({
 
   return (
     <main id="main-content">
-      <section className="hub-page-hero hub-shared-page-hero">
+      <section className={`hub-page-hero hub-shared-page-hero ${pageKey === "workstations" ? "hub-workstation-page-hero" : ""}`}>
         <div className="site-container grid items-center gap-8 py-10 md:grid-cols-[0.92fr_1.08fr] md:py-14 lg:gap-16 lg:py-16">
           <div className="relative z-10 max-w-2xl">
-            <h1 className="display-title gradient-text max-w-2xl">A place to work, learn and grow your beauty business</h1>
+            <h1 className="display-title gradient-text max-w-2xl">{pageKey === "workstations" ? page.title : "A place to work, learn and grow your beauty business"}</h1>
           </div>
           <figure className="hub-hero-visual relative" aria-label={page.imageAlt ?? page.title}>
             <img
-              src={page.image ?? "/Elegant%20Pink%20and%20Gold%20Makeup%20Set-2.png"}
-              alt={page.imageAlt ?? page.title}
+              src={pageKey === "workstations" ? "/IMG-20261123-WA3158.jpg" : page.image ?? "/Elegant%20Pink%20and%20Gold%20Makeup%20Set-2.png"}
+              alt={pageKey === "workstations" ? "Hair and beauty workstation rental space" : page.imageAlt ?? page.title}
               className="hub-hero-image"
               fetchPriority="high"
             />
@@ -356,7 +356,7 @@ function ServicesPageContent({ page }: { page: (typeof hubPages)[PageKey] }) {
     <main id="main-content" className="hub-services-page">
       <section className="site-container hub-services-intro section-space">
         <p className="eyebrow">{page.eyebrow}</p>
-        <h1 className="display-title gradient-text">{page.title}</h1>
+        <h1 className="display-title gradient-text">{page.title.replace(/HAIR AND BEAUTY SERVICES/gi, "").trim()}</h1>
         <p className="mt-5 max-w-3xl text-base leading-8 text-muted-foreground">{page.sectionText}</p>
       </section>
 
@@ -588,6 +588,10 @@ function WorkstationContent({ page }: { page: (typeof hubPages)[PageKey] }) {
             <p className="eyebrow">The shared workspace</p>
             <h2 className="mt-3 text-3xl text-foreground md:text-4xl">{page.sectionTitle}</h2>
             <ExpandableCopy className="mt-5 text-base leading-8 text-muted-foreground"><p className="mt-5 text-base leading-8 text-muted-foreground">{page.sectionText}</p></ExpandableCopy>
+            <p className="mt-5 max-w-3xl text-sm leading-7 text-muted-foreground">
+              Workstation rental is subject to availability, approval and a written rental agreement. Renters operate their own independent businesses, manage their own clients and are responsible for their tools, products, licences and applicable business or professional requirements. Shared areas and equipment must be used responsibly; each renter is expected to maintain cleanliness, follow health and safety procedures, respect other practitioners and clients, and comply with the Hub’s operating rules. Rental fees must be paid in accordance with the agreed schedule. Deposits, cancellations, access hours, included facilities, damage, notice periods and any additional charges will be confirmed in the individual agreement before a booking is accepted. An enquiry alone does not reserve a workstation.
+            </p>
+            <img className="hub-workstation-editorial-image hub-workstation-mid-image" src="/IMG-20261123-WA6292.jpg" alt="Workstation facilities at the Hub" loading="lazy" />
           </div>
           <div className="hub-capacity-card">
             <span className="font-display text-5xl text-primary">
@@ -609,6 +613,9 @@ function WorkstationContent({ page }: { page: (typeof hubPages)[PageKey] }) {
             title="Choose the period that works for you."
             text="Prices shown below are the listed workstation rental rates. Confirm availability, inclusions and agreement terms with the Hub before making plans."
           />
+          <p className="mt-5 max-w-3xl text-sm leading-7 text-muted-foreground">
+            Workstation rental is currently listed at R250 per day, R1,200 per week or R4,500 per month. The applicable rate and rental period are agreed before occupation. Renters should budget separately for their own stock, consumables, tools, transport, staffing and business overheads unless an item is expressly included in the written agreement. Any deposit, payment due date, late-payment arrangement, utilities or equipment charges, and applicable refunds will be disclosed before payment. The Hub will confirm the current rate, availability and what is included when responding to an enquiry; rates should not be treated as a confirmed booking or financial commitment until both parties agree in writing.
+          </p>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {prices.map((option) => (
               <article key={option.period} className="hub-price-card hub-price-card-large">
@@ -628,6 +635,7 @@ function WorkstationContent({ page }: { page: (typeof hubPages)[PageKey] }) {
               </article>
             ))}
           </div>
+          <img className="hub-workstation-editorial-image hub-workstation-final-image" src="/IMG-20261123-WA8662.jpg" alt="Additional view of the workstation environment" loading="lazy" />
         </div>
       </section>
 
