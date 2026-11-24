@@ -570,6 +570,16 @@ function ItemGrid({ items, list = false }: { items: HubItem[]; list?: boolean })
   );
 }
 
+function SectionIntro({ eyebrow, title, text }: { eyebrow: string; title: string; text: string }) {
+  return (
+    <div className="max-w-3xl">
+      <p className="eyebrow">{eyebrow}</p>
+      <h2 className="mt-3 text-3xl text-foreground md:text-4xl">{title}</h2>
+      <p className="mt-4 text-base leading-7 text-muted-foreground">{text}</p>
+    </div>
+  );
+}
+
 function WorkstationContent({ page }: { page: (typeof hubPages)[PageKey] }) {
   const settings = useHubSettings();
   const prices = settings.workstations.prices.map((option) => ({
