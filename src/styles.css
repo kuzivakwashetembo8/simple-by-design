@@ -1364,15 +1364,15 @@ footer.bg-hub-footer::before {
   width: 3.75rem;
   height: 3.75rem;
   place-items: center;
-  border: 2px solid #fff;
+  border: 0;
   border-radius: 50%;
-  background: var(--color-primary);
+  background: #25d366;
   color: #fff;
   box-shadow: 0 8px 26px oklch(0.18 0.04 300 / 28%);
   transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
 }
 .hub-floating-call svg { width: 1.55rem; height: 1.55rem; stroke-width: 2.2; }
-.hub-floating-call:hover { transform: translateY(-3px); background: var(--color-accent); box-shadow: 0 12px 30px oklch(0.18 0.04 300 / 34%); }
+.hub-floating-call:hover { transform: translateY(-3px); background: #1fb85a; box-shadow: 0 12px 30px oklch(0.18 0.04 300 / 34%); }
 .hub-floating-call:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 4px; }
 @media (max-width: 767px) {
   .hub-floating-call { right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); width: 3.5rem; height: 3.5rem; }
