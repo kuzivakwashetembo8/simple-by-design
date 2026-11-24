@@ -1771,3 +1771,38 @@ footer.bg-hub-footer::before {
 @media (max-width: 900px) { .hub-services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .hub-services-grid { grid-template-columns: 1fr; } .hub-service-card { padding: 1.3rem; } }
 @media (prefers-reduced-motion: reduce) { .hub-service-card { transition: none; } .hub-service-card:hover { transform: none; } }
+
+
+/* Workstation page: centered editorial imagery and a softer neutral service-card backdrop. */
+.hub-services-grid-section { background: #f4f2f3; }
+.hub-workstation-page-hero .site-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+.hub-workstation-page-hero .site-container > div { max-width: 52rem; }
+.hub-workstation-page-hero .site-container h1 { max-width: 18ch; margin-inline: auto; }
+.hub-workstation-page-hero .hub-hero-visual {
+  width: min(100%, 58rem);
+  margin-inline: auto;
+}
+.hub-workstation-page-hero .hub-hero-image {
+  display: block;
+  width: 100%;
+  max-height: 34rem;
+  margin-inline: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.hub-workstation-editorial-image {
+  display: block;
+  width: min(100%, 54rem);
+  max-height: 34rem;
+  margin-inline: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.hub-workstation-mid-image { margin-top: 2rem; }
+.hub-workstation-final-image { margin-top: 2.5rem; }
