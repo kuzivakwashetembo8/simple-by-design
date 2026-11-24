@@ -111,7 +111,6 @@ export function HomeExperience() {
 
       <section className="site-container hub-home-map-section">
         <div className="hub-map-heading">
-          <p className="eyebrow">Visit the Hub</p>
           <h2>Find us in Belgravia, East London.</h2>
           <p>{contact.address}</p>
         </div>
