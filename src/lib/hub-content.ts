@@ -134,14 +134,14 @@ export const hubPages: Record<PageKey, HubPageContent> = {
         title: "Braids and protective styling",
         description:
           "Braids, twists, cornrows and other protective styles, with a consultation about the look and care routine you want.",
-        image: "/images/braiding-session.webp",
+        image: "/IMG-20261123-WA8701.jpg",
         imageAlt: "Close view of a braiding session",
       },
       {
         title: "Styling, washing and treatments",
         description:
           "Hair styling, washing, treatments and everyday hair-care services, based on your hair needs and the practitioner's offering.",
-        image: "/images/hub-hero.webp",
+        image: "/IMG-20261123-WA0575.jpg",
         imageAlt: "Hair professional working with a client",
       },
       {
@@ -155,21 +155,21 @@ export const hubPages: Record<PageKey, HubPageContent> = {
         title: "Locs and maintenance",
         description:
           "Dreadlock styling and maintenance, plus undoing or unplaiting services where a practitioner offers them.",
-        image: "/images/hub-hero.webp",
+        image: "/IMG-20261123-WA0575.jpg",
         imageAlt: "Hair styling in progress",
       },
       {
         title: "Nails and make-up",
         description:
           "Nail services and make-up for everyday wear, celebrations, photographs and special occasions.",
-        image: "/images/nail-artistry.webp",
+        image: "/IMG-20261123-WA4698.jpg",
         imageAlt: "Nail professional working on a client's nails",
       },
       {
         title: "Bridal and occasion styling",
         description:
           "Hairstyles for bridal events, graduations, matric balls, engagements and other important occasions.",
-        image: "/images/training-workshop.webp",
+        image: "/IMG-20261123-WA8701.jpg",
         imageAlt: "Beauty professionals preparing a client",
       },
     ],
@@ -237,7 +237,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Learning that connects technique with professional practice.",
     sectionText:
       "The Hub aims to create opportunities for practical workshops, masterclasses and business learning. Topics may include hair preparation and relaxing, styling, cutting, hair and scalp care, hygiene, customer service, salon management, pricing, record-keeping, compliance and customer relationships. Specific sessions, facilitators, dates and entry requirements are confirmed before enrolment.",
-    image: "/images/training-workshop.webp",
+    image: "/IMG-20261123-WA8701.jpg",
     imageAlt: "A practical learning session in a hair and beauty workspace",
     model: "/nail-polish.glb",
     modelAlt: "A rotating 3D nail polish bottle model",
@@ -341,7 +341,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Present your work with clarity and purpose.",
     sectionText:
       "A clear brand helps customers understand what you offer and what makes your work distinct. The Hub can help practitioners shape their positioning, present their services and plan more consistent communications. The scope of each project is agreed before work begins.",
-    image: "/images/braiding-session.webp",
+    image: "/IMG-20261123-WA8701.jpg",
     imageAlt: "A beauty professional creating a detailed hairstyle",
     layout: "grid",
     items: [
@@ -390,7 +390,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Learn, participate and build useful connections.",
     sectionText:
       "The Hub aims to connect practitioners with people, spaces and experiences that can support professional development. Depending on partner arrangements, this may include mentorship, exhibitions, pop-up markets, product demonstrations, industry discussions, event styling and referrals to suitable employment or workplace-experience opportunities.",
-    image: "/images/training-workshop.webp",
+    image: "/IMG-20261123-WA8701.jpg",
     imageAlt: "Beauty professionals learning and sharing ideas",
     layout: "grid",
     items: [
@@ -440,7 +440,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Bring expertise, resources and opportunity together.",
     sectionText:
       "The Hub welcomes conversations with training institutions, beauty-product brands, businesses, development agencies and relevant organisations or individuals. Partnership ideas can be shaped around practical learning, enterprise development and access to wider networks.",
-    image: "/images/training-workshop.webp",
+    image: "/IMG-20261123-WA8701.jpg",
     imageAlt: "A collaborative training session in a beauty workspace",
     layout: "grid",
     items: [
@@ -581,7 +581,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
     sectionTitle: "Start with a conversation.",
     sectionText:
       "Contact the Hub about hair and beauty services, workstation rental, training, business development, branding, mentorship, health and safety or a potential partnership.",
-    image: "/images/hub-hero.webp",
+    image: "/IMG-20261123-WA0575.jpg",
     imageAlt: "Hair and beauty professional at work",
     layout: "contact",
     ctaLabel: "Contact the Hub",

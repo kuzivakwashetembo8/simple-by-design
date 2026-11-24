@@ -385,7 +385,7 @@ export function HubHome() {
         />
         <div className="mt-9 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           <HomeOffering
-            image="/images/braiding-session.webp"
+            image="/IMG-20261123-WA8701.jpg"
             alt="A hair professional braiding a client's hair"
             icon={<Scissors aria-hidden="true" />}
             title="Hair and beauty services"
@@ -401,7 +401,7 @@ export function HubHome() {
             to="/workstations"
           />
           <HomeOffering
-            image="/images/training-workshop.webp"
+            image="/IMG-20261123-WA8701.jpg"
             alt="A practical hair and beauty workshop"
             icon={<GraduationCap aria-hidden="true" />}
             title="Training and learning"
@@ -409,7 +409,7 @@ export function HubHome() {
             to="/training"
           />
           <HomeOffering
-            image="/images/hub-hero.webp"
+            image="/IMG-20261123-WA0575.jpg"
             alt="Beauty professional working with a client"
             icon={<BriefcaseBusiness aria-hidden="true" />}
             title="Business support"
@@ -417,7 +417,7 @@ export function HubHome() {
             to="/business-support"
           />
           <HomeOffering
-            image="/images/nail-artistry.webp"
+            image="/IMG-20261123-WA4698.jpg"
             alt="Nail professional providing a beauty service"
             icon={<Palette aria-hidden="true" />}
             title="Branding and creative support"
@@ -425,7 +425,7 @@ export function HubHome() {
             to="/branding"
           />
           <HomeOffering
-            image="/images/training-workshop.webp"
+            image="/IMG-20261123-WA8701.jpg"
             alt="Beauty professionals learning together"
             icon={<Handshake aria-hidden="true" />}
             title="Mentorship and partnerships"
@@ -592,7 +592,7 @@ function HomeOffering({
   return (
     <Link to={to} className="hub-offering-card group">
       <div className="hub-photo-frame">
-        <img src={image} alt={alt} loading="lazy" className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+        <img src={image} alt={alt} loading="lazy" className={`aspect-[16/10] w-full ${image.startsWith("/IMG-") ? "object-contain" : "object-cover"} transition-transform duration-500 group-hover:scale-[1.03]`} />
         <span className="hub-photo-title">{title}</span>
       </div>
       <div className="p-5 sm:p-6">
