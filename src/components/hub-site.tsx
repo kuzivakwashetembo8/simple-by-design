@@ -355,7 +355,6 @@ function ServicesPageContent({ page }: { page: (typeof hubPages)[PageKey] }) {
   return (
     <main id="main-content" className="hub-services-page">
       <section className="site-container hub-services-intro section-space">
-        <p className="eyebrow">{page.eyebrow}</p>
         <h1 className="display-title gradient-text">{page.title.replace(/HAIR AND BEAUTY SERVICES/gi, "").trim()}</h1>
         <p className="mt-5 max-w-3xl text-base leading-8 text-muted-foreground">{page.sectionText}</p>
       </section>
