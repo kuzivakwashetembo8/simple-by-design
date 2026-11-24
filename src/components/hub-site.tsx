@@ -322,13 +322,14 @@ export function HubPage({
 
 type ServiceModalState = { kind: "details" | "request"; service: HubItem; serviceCategory: string } | null;
 
-const serviceIcons = [Scissors, Droplets, Palette, Sparkles, Hand, Crown];
+const serviceIcons = [Scissors, Droplets, Palette, Sparkles, Hand, Palette, Crown];
 const serviceCategories = [
   "Braids, twists and cornrows",
   "Washing, treatments and hair care",
   "Colouring and relaxing",
   "Dreadlocks and maintenance",
   "Nails",
+  "Make-up",
   "Bridal, graduation, matric ball or engagement styling",
 ];
 
@@ -344,7 +345,12 @@ function ServicesPageContent({ page }: { page: (typeof hubPages)[PageKey] }) {
     return () => window.removeEventListener("keydown", closeOnEscape);
   }, [modal]);
 
-  const services = page.items ?? [];
+  const services = (page.items ?? []).flatMap((service) => service.title === "Nails and make-up"
+    ? [
+        { ...service, title: "Nail services", description: "Nail care and styling for everyday wear, celebrations and special occasions, based on the practitioner's offering." },
+        { ...service, title: "Make-up artistry", description: "Make-up for everyday looks, celebrations, photographs and special occasions, with a consultation about the finish you want." },
+      ]
+    : [service]);
 
   return (
     <main id="main-content" className="hub-services-page">
