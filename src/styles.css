@@ -1773,8 +1773,11 @@ footer.bg-hub-footer::before {
 @media (prefers-reduced-motion: reduce) { .hub-service-card { transition: none; } .hub-service-card:hover { transform: none; } }
 
 
-/* Workstation page: centered editorial imagery and a softer neutral service-card backdrop. */
-.hub-services-grid-section { background: #f4f2f3; }
+/* Services page: continuous off-white canvas; the site header and footer sit outside this main. */
+.hub-services-page { background: #f4f2f3; }
+.hub-services-grid-section { background: transparent; }
+
+/* Workstation page: centered editorial imagery. */
 .hub-workstation-page-hero .site-container {
   display: flex;
   flex-direction: column;
