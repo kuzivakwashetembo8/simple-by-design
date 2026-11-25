@@ -63,8 +63,8 @@ export function TrainingPageContent() {
           </div>
           <div className="hub-training-video-frame">
             <iframe
-              src="https://www.youtube.com/embed?listType=search&list=basics%20in%20beauty%20course"
-              title="Basics in beauty course videos on YouTube"
+              src="https://www.youtube.com/embed/-DkhwdNS4vM"
+              title="Hair course for beginners: haircut, colour and treatment"
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
