@@ -290,9 +290,11 @@ export function HubPage({
     <main id="main-content">
       <section className={`hub-page-hero hub-shared-page-hero ${pageKey === "workstations" ? "hub-workstation-page-hero" : ""}`}>
         <div className="site-container grid items-center gap-8 py-10 md:grid-cols-[0.92fr_1.08fr] md:py-14 lg:gap-16 lg:py-16">
-          <div className="relative z-10 max-w-2xl">
-            <h1 className="display-title gradient-text max-w-2xl">{pageKey === "workstations" ? page.title : "A place to work, learn and grow your beauty business"}</h1>
-          </div>
+          {pageKey !== "workstations" ? (
+            <div className="relative z-10 max-w-2xl">
+              <h1 className="display-title gradient-text max-w-2xl">A place to work, learn and grow your beauty business</h1>
+            </div>
+          ) : null}
           <figure className="hub-hero-visual relative" aria-label={page.imageAlt ?? page.title}>
             <img
               src={pageKey === "workstations" ? "/IMG-20261123-WA3158.jpg" : page.image ?? "/Elegant%20Pink%20and%20Gold%20Makeup%20Set-2.png"}
@@ -741,7 +743,7 @@ function PageCallToAction({
   text: string;
 }) {
   return (
-    <section className="bg-pink-soft">
+    <section className={`hub-page-cta bg-pink-soft ${pageKey === "workstations" ? "hub-page-cta-workstations" : ""}`}>
       <div className="site-container flex flex-col gap-6 py-10 md:flex-row md:items-center md:justify-between md:py-14">
         <div className="max-w-3xl">
           <p className="eyebrow">Take the next step</p>
