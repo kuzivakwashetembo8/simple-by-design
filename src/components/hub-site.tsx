@@ -23,6 +23,8 @@ import {
 import { Button } from "@/components/ui/button";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { HomeExperience } from "@/components/home-experience";
+import { FaqPageContent } from "@/components/faq-page";
+import { TrainingPageContent } from "@/components/training-page";
 import { aboutBlogPosts, mockTestimonials } from "@/lib/about-content";
 import type { EnquiryType } from "@/lib/enquiry-schema";
 import {
@@ -281,6 +283,8 @@ export function HubPage({
 
   if (pageKey === "about") return <AboutPageContent page={page} />;
   if (pageKey === "services") return <ServicesPageContent page={page} />;
+  if (pageKey === "training") return <TrainingPageContent />;
+  if (pageKey === "faq") return <FaqPageContent page={page} />;
 
   return (
     <main id="main-content">
@@ -635,7 +639,7 @@ function WorkstationContent({ page }: { page: (typeof hubPages)[PageKey] }) {
                 <ExpandableCopy className="mt-3 min-h-12 text-sm leading-6 text-muted-foreground"><p className="mt-3 min-h-12 text-sm leading-6 text-muted-foreground">
                   {option.note}
                 </p></ExpandableCopy>
-                <Button asChild variant="outline" className="mt-6 w-full">
+                <Button asChild variant="outline" className="mt-6 w-full hub-hero-action hub-hero-action-primary">
                   <Link to="/contact" search={{ type: "workstation_rental" }}>
                     Enquire about {option.period.toLowerCase()} rental{" "}
                     <ArrowRight aria-hidden="true" />
