@@ -23,6 +23,8 @@ import {
 import { Button } from "@/components/ui/button";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { HomeExperience } from "@/components/home-experience";
+import { FaqPageContent } from "@/components/faq-page";
+import { TrainingPageContent } from "@/components/training-page";
 import { aboutBlogPosts, mockTestimonials } from "@/lib/about-content";
 import type { EnquiryType } from "@/lib/enquiry-schema";
 import {
@@ -281,14 +283,18 @@ export function HubPage({
 
   if (pageKey === "about") return <AboutPageContent page={page} />;
   if (pageKey === "services") return <ServicesPageContent page={page} />;
+  if (pageKey === "training") return <TrainingPageContent />;
+  if (pageKey === "faq") return <FaqPageContent page={page} />;
 
   return (
     <main id="main-content">
       <section className={`hub-page-hero hub-shared-page-hero ${pageKey === "workstations" ? "hub-workstation-page-hero" : ""}`}>
         <div className="site-container grid items-center gap-8 py-10 md:grid-cols-[0.92fr_1.08fr] md:py-14 lg:gap-16 lg:py-16">
-          <div className="relative z-10 max-w-2xl">
-            <h1 className="display-title gradient-text max-w-2xl">{pageKey === "workstations" ? page.title : "A place to work, learn and grow your beauty business"}</h1>
-          </div>
+          {pageKey !== "workstations" ? (
+            <div className="relative z-10 max-w-2xl">
+              <h1 className="display-title gradient-text max-w-2xl">A place to work, learn and grow your beauty business</h1>
+            </div>
+          ) : null}
           <figure className="hub-hero-visual relative" aria-label={page.imageAlt ?? page.title}>
             <img
               src={pageKey === "workstations" ? "/IMG-20261123-WA3158.jpg" : page.image ?? "/Elegant%20Pink%20and%20Gold%20Makeup%20Set-2.png"}
@@ -635,7 +641,7 @@ function WorkstationContent({ page }: { page: (typeof hubPages)[PageKey] }) {
                 <ExpandableCopy className="mt-3 min-h-12 text-sm leading-6 text-muted-foreground"><p className="mt-3 min-h-12 text-sm leading-6 text-muted-foreground">
                   {option.note}
                 </p></ExpandableCopy>
-                <Button asChild variant="outline" className="mt-6 w-full">
+                <Button asChild variant="outline" className="mt-6 w-full hub-hero-action hub-hero-action-primary">
                   <Link to="/contact" search={{ type: "workstation_rental" }}>
                     Enquire about {option.period.toLowerCase()} rental{" "}
                     <ArrowRight aria-hidden="true" />
@@ -737,7 +743,7 @@ function PageCallToAction({
   text: string;
 }) {
   return (
-    <section className="bg-pink-soft">
+    <section className={`hub-page-cta bg-pink-soft ${pageKey === "workstations" ? "hub-page-cta-workstations" : ""}`}>
       <div className="site-container flex flex-col gap-6 py-10 md:flex-row md:items-center md:justify-between md:py-14">
         <div className="max-w-3xl">
           <p className="eyebrow">Take the next step</p>
