@@ -274,8 +274,8 @@ export const hubPages: Record<PageKey, HubPageContent> = {
       {
         title: "Compliance awareness",
         description: "Build awareness of common business responsibilities and why it is important to check current legal, regulatory and professional requirements before offering services.",
-        image: new URL("../../Intellectual Property Agreement Desk Setup.png", import.meta.url).href,
-        imageAlt: "Intellectual property agreement on a clipboard beside a laptop and glasses",
+        image: "/images/shared-salon.webp",
+        imageAlt: "A clean professional salon workspace",
       },
     ],
   },
