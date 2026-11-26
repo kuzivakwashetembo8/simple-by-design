@@ -148,7 +148,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
         title: "Colouring and relaxing",
         description:
           "Colour and relaxing services, with consultation about hair condition, desired results and appropriate aftercare.",
-        image: "/images/shared-salon.webp",
+        image: "/Luxurious%20Modern%20Salon%20Showcase-5.png",
         imageAlt: "Professional salon workspace",
       },
       {
@@ -251,7 +251,7 @@ export const hubPages: Record<PageKey, HubPageContent> = {
         title: "Hygiene and safe practice",
         description: "Build consistent salon hygiene habits through tool cleaning, sanitation routines, product handling and safe service practices. Understand how good preparation protects both clients and practitioners.",
         image: "/images/shared-salon.webp",
-        imageAlt: "A clean professional salon workspace",
+        imageAlt: "A contemporary luxury salon interior",
       },
       {
         title: "Client service",
