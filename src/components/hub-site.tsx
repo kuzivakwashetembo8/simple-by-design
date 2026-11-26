@@ -283,6 +283,7 @@ export function HubPage({
   if (pageKey === "about") return <AboutPageContent page={page} />;
   if (pageKey === "services") return <ServicesPageContent page={page} />;
   if (pageKey === "training") return <TrainingPageContent page={page} />;
+  if (pageKey === "businessSupport") return <BusinessSupportPageContent />;
   if (["businessSupport", "creativeStudio", "mentorship", "partnerships", "healthSafety", "faq"].includes(pageKey)) {
     return <main id="main-content" className="hub-empty-page" aria-label="Page content" />;
   }
@@ -400,6 +401,97 @@ function TrainingPageContent({ page }: { page: (typeof hubPages)[PageKey] }) {
           </section>
         </div>
       ) : null}
+    </main>
+  );
+}
+
+
+function BusinessSupportPageContent() {
+  const supportAreas = [
+    { number: "01", title: "Business registration guidance", text: "Understand the steps involved in formalising your business, the information to prepare and where to seek the relevant registration support." },
+    { number: "02", title: "Pricing and financial basics", text: "Work through service costs, pricing decisions, simple budgeting, income and expense tracking so you can make more informed business choices." },
+    { number: "03", title: "Business profiles and plans", text: "Shape a clear business profile and practical plan that explain your services, customers, goals, operating needs and next steps." },
+    { number: "04", title: "Marketing and customer growth", text: "Explore practical ways to present your services, communicate with customers, manage appointments and encourage repeat business." },
+    { number: "05", title: "Funding-readiness documents", text: "Prepare and organise the business information and supporting documents that may be requested when exploring suitable funding opportunities." },
+    { number: "06", title: "Salon operations and compliance", text: "Build stronger day-to-day routines for record-keeping, customer care, hygiene, health and safety, and responsible salon management." },
+  ];
+
+  return (
+    <main id="main-content" className="hub-business-support-page">
+      <section className="hub-business-support-hero">
+        <div className="site-container hub-business-support-hero-grid">
+          <div className="hub-business-support-hero-copy">
+            <p className="eyebrow">Business support · Build with intention</p>
+            <h1>Good business takes more than good technique.</h1>
+            <p>Practical guidance for independent beauty professionals who want to organise their work, strengthen their business foundations and plan their next stage of growth.</p>
+            <Button asChild size="lg" className="mt-7">
+              <Link to="/contact" search={{ type: "business_support" }}>Discuss your business goals <ArrowUpRight aria-hidden="true" /></Link>
+            </Button>
+          </div>
+          <figure className="hub-business-support-hero-image">
+            <img src="/images/shared-salon.webp" alt="A professional shared salon environment" fetchPriority="high" />
+            <figcaption>Build your business around the quality of your work.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section className="hub-business-support-intro">
+        <div className="site-container hub-business-support-intro-inner">
+          <p className="eyebrow">A practical starting point</p>
+          <h2>Turn your skills into a stronger business foundation.</h2>
+          <p>Running an independent salon or beauty service involves more than delivering excellent work. Pricing, customer relationships, records, promotion and compliance all contribute to a sustainable operation. The Hub helps practitioners identify practical priorities and work through the support relevant to their situation.</p>
+        </div>
+      </section>
+
+      <section className="site-container section-space hub-business-support-areas" aria-labelledby="hub-business-support-areas-title">
+        <div className="hub-business-support-section-heading">
+          <p className="eyebrow">How we can help</p>
+          <h2 id="hub-business-support-areas-title">Support for the business behind the beauty.</h2>
+          <p>Explore the areas where practical guidance may help you move forward.</p>
+        </div>
+        <div className="hub-business-support-area-grid">
+          {supportAreas.map((area) => (
+            <article className="hub-business-support-area-card" key={area.number}>
+              <span>{area.number}</span>
+              <h3>{area.title}</h3>
+              <p>{area.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="hub-business-support-approach">
+        <div className="site-container hub-business-support-approach-grid">
+          <div>
+            <p className="eyebrow">A useful, focused process</p>
+            <h2>Start with the question in front of you.</h2>
+            <p>Business support is shaped around the service requested and the information available. You do not need to have every answer before starting a conversation.</p>
+          </div>
+          <ol>
+            <li><span>01</span><div><h3>Tell us where you are</h3><p>Share what your business does, what stage you are at and the challenge you want to address.</p></div></li>
+            <li><span>02</span><div><h3>Identify the priority</h3><p>Discuss the most useful next step, whether that is pricing, records, registration guidance or a business profile.</p></div></li>
+            <li><span>03</span><div><h3>Agree on the support</h3><p>The Hub will clarify the scope, information needed and any applicable next steps before support proceeds.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section className="site-container hub-business-support-readiness">
+        <div className="hub-business-support-readiness-panel">
+          <div>
+            <p className="eyebrow">Plan responsibly</p>
+            <h2>Prepare for opportunity. Keep expectations realistic.</h2>
+            <p>The Hub can help you organise information and improve funding readiness, but does not provide or guarantee funding, grants, contracts or business outcomes. Any application remains subject to the relevant organisation’s criteria and decision.</p>
+          </div>
+          <div className="hub-business-support-readiness-note">
+            <ShieldCheck aria-hidden="true" />
+            <p>Clear information, practical planning and consistent business records are useful foundations—whatever your next goal may be.</p>
+          </div>
+        </div>
+        <div className="hub-business-support-bottom-cta">
+          <div><p className="eyebrow">Take the next step</p><h2>What would make the biggest difference to your business?</h2></div>
+          <Button asChild size="lg"><Link to="/contact" search={{ type: "business_support" }}>Enquire about business support <ArrowUpRight aria-hidden="true" /></Link></Button>
+        </div>
+      </section>
     </main>
   );
 }
