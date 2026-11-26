@@ -342,15 +342,7 @@ function TrainingPageContent({ page }: { page: (typeof hubPages)[PageKey] }) {
       <section className="hub-training-hero" aria-labelledby="hub-training-title">
         <div className="hub-training-hero-overlay">
           <div className="site-container hub-training-hero-content">
-            <p className="eyebrow">Training and skills development</p>
             <h1 id="hub-training-title">Learn practical skills in the beauty industry</h1>
-            <div className="hub-training-actions">
-              <Button type="button" variant="outline" onClick={() => document.getElementById("training-courses")?.scrollIntoView({ behavior: "smooth" })}>Learn More</Button>
-              <Button type="button" onClick={() => setModal({ kind: "register" })}>Register</Button>
-              <Button asChild type="button" variant="outline">
-                <Link to="/contact" search={{ type: "training" }}>Inquire</Link>
-              </Button>
-            </div>
           </div>
         </div>
       </section>
