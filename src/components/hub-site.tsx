@@ -283,7 +283,8 @@ export function HubPage({
   if (pageKey === "about") return <AboutPageContent page={page} />;
   if (pageKey === "services") return <ServicesPageContent page={page} />;
   if (pageKey === "training") return <TrainingPageContent page={page} />;
-  if (["businessSupport", "creativeStudio", "mentorship", "partnerships", "healthSafety", "faq"].includes(pageKey)) {
+  if (pageKey === "businessSupport") return <BusinessSupportPageContent page={page} />;
+  if (["creativeStudio", "mentorship", "partnerships", "healthSafety", "faq"].includes(pageKey)) {
     return <main id="main-content" className="hub-empty-page" aria-label="Page content" />;
   }
 
@@ -321,6 +322,111 @@ export function HubPage({
       {pageKey !== "workstations" && page.ctaLabel && page.ctaText ? (
         <PageCallToAction pageKey={pageKey} label={page.ctaLabel} text={page.ctaText} />
       ) : null}
+    </main>
+  );
+}
+
+function BusinessSupportPageContent({ page }: { page: (typeof hubPages)[PageKey] }) {
+  const supportAreas = page.items ?? [];
+  return (
+    <main id="main-content" className="hub-business-support-page">
+      <section className="hub-page-hero">
+        <div className="site-container grid items-center gap-10 py-12 md:grid-cols-[1fr_0.9fr] md:py-16 lg:gap-16">
+          <div className="max-w-2xl">
+            <p className="eyebrow">{page.eyebrow}</p>
+            <h1 className="display-title gradient-text mt-3 text-4xl md:text-5xl lg:text-6xl">{page.title}</h1>
+            <p className="mt-6 max-w-xl text-base leading-8 text-muted-foreground">{page.sectionText}</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Button asChild size="lg"><Link to="/contact" search={{ type: "business_support" }}>Discuss your business <ArrowUpRight aria-hidden="true" /></Link></Button>
+              <Button asChild size="lg" variant="outline"><Link to="/contact">Contact the Hub <ArrowRight aria-hidden="true" /></Link></Button>
+            </div>
+          </div>
+          <figure className="hub-page-visual hub-page-product-visual">
+            <img src={page.image ?? "/IMG-20261123-WA3158.jpg"} alt={page.imageAlt ?? "Beauty professional working in a salon"} className="aspect-[4/3] w-full object-cover" fetchPriority="high" />
+          </figure>
+        </div>
+      </section>
+
+      <section className="site-container section-space" aria-labelledby="business-support-areas">
+        <div className="max-w-3xl">
+          <p className="eyebrow">Support that meets you where you are</p>
+          <h2 id="business-support-areas" className="mt-3 text-3xl text-foreground md:text-4xl">Build strong foundations around your skills.</h2>
+          <p className="mt-4 text-base leading-7 text-muted-foreground">Whether you are formalising a new venture or improving an established salon business, start with the areas that will make the biggest practical difference.</p>
+        </div>
+        <div className="mt-9 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+          {supportAreas.map((item, index) => (
+            <article key={item.title} className="hub-detail-card min-h-48">
+              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-pink-soft text-primary"><Sparkles aria-hidden="true" className="size-5" /></span>
+              <div>
+                <p className="eyebrow">0{index + 1}</p>
+                <h3 className="mt-2 text-lg text-foreground">{item.title}</h3>
+                <p className="mt-2 text-sm leading-7 text-muted-foreground">{item.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-lavender-soft">
+        <div className="site-container grid gap-10 py-16 md:grid-cols-[0.85fr_1.15fr] md:items-start md:py-20">
+          <div>
+            <p className="eyebrow">The everyday business toolkit</p>
+            <h2 className="mt-3 text-3xl text-foreground md:text-4xl">Make the day-to-day easier to manage.</h2>
+            <p className="mt-5 text-base leading-8 text-muted-foreground">Good business habits help you understand how your salon is performing, serve clients consistently and make decisions with more confidence.</p>
+          </div>
+          <div className="grid gap-5 sm:grid-cols-2">
+            <article className="border border-border bg-white p-6 shadow-sm">
+              <h3 className="text-lg font-semibold text-foreground">Know your numbers</h3>
+              <p className="mt-2 text-sm leading-7 text-muted-foreground">Map the cost of products, consumables, time and overheads. Use that picture to review service prices and keep simple income and expense records.</p>
+              <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
+                <li className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" /> Cost and price awareness</li>
+                <li className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" /> Basic cash-flow records</li>
+                <li className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" /> Simple business goals</li>
+              </ul>
+            </article>
+            <article className="border border-border bg-white p-6 shadow-sm">
+              <h3 className="text-lg font-semibold text-foreground">Look after your clients</h3>
+              <p className="mt-2 text-sm leading-7 text-muted-foreground">Create a reliable experience from first enquiry to follow-up. Clear communication and organised appointments can support trust and repeat business.</p>
+              <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
+                <li className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" /> Appointment planning</li>
+                <li className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" /> Client communication</li>
+                <li className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" /> Service and client records</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="site-container section-space">
+        <div className="max-w-3xl">
+          <p className="eyebrow">A practical way to get started</p>
+          <h2 className="mt-3 text-3xl text-foreground md:text-4xl">Start with a conversation. Leave with clearer next steps.</h2>
+        </div>
+        <div className="mt-9 grid gap-4 md:grid-cols-3">
+          {[
+            { number: "01", title: "Tell us where you are", body: "Share what you offer, how you currently operate and the business question you want to work through." },
+            { number: "02", title: "Identify priorities", body: "Discuss the most relevant support area, information to prepare and any specialist guidance you may need." },
+            { number: "03", title: "Agree the next step", body: "Confirm the scope of support, responsibilities and any follow-up. The level of assistance depends on your request." },
+          ].map((step) => (
+            <article key={step.number} className="border-t-2 border-primary bg-white py-5 pr-4">
+              <p className="font-display text-3xl text-primary">{step.number}</p>
+              <h3 className="mt-3 text-xl text-foreground">{step.title}</h3>
+              <p className="mt-2 text-sm leading-7 text-muted-foreground">{step.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-pink-soft">
+        <div className="site-container grid gap-6 py-12 md:grid-cols-[1fr_auto] md:items-center md:py-16">
+          <div className="max-w-3xl">
+            <p className="eyebrow">Take the next step</p>
+            <h2 className="mt-3 text-2xl text-foreground md:text-3xl">Let’s talk about what your business needs next.</h2>
+            <p className="mt-3 text-sm leading-7 text-muted-foreground">The Hub provides practical guidance and signposting. It does not replace professional legal, tax, accounting or regulatory advice. Funding, grants, contracts and commercial opportunities are not guaranteed.</p>
+          </div>
+          <Button asChild size="lg"><Link to="/contact" search={{ type: "business_support" }}>Make an enquiry <ArrowUpRight aria-hidden="true" /></Link></Button>
+        </div>
+      </section>
     </main>
   );
 }
