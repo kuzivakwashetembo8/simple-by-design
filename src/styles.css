@@ -3134,3 +3134,20 @@ html:has(.hub-faq-conversation-page)::-webkit-scrollbar-thumb:hover { background
   .hub-partnerships-shell,
   .hub-partnerships-article { overflow-x: clip; }
 }
+
+
+/* Final logo sizing: balanced header mark and correctly scaled splash artwork. */
+.site-header-brand { align-items: center; gap: .55rem; }
+.site-header-brand > a:first-child { display: flex; width: auto; height: 2.55rem; flex: 0 1 auto; align-items: center; justify-content: center; }
+.site-header-brand > a:first-child img { display: block; width: auto; max-width: min(8.5rem, 28vw); height: 2.35rem; object-fit: contain; }
+.site-header-brand .site-header-contact-icon { display: grid; width: 2.55rem; height: 2.55rem; flex: 0 0 2.55rem; place-items: center; }
+.site-header-brand .site-header-contact-icon img { display: block; width: 2.05rem; height: 2.05rem; object-fit: contain; }
+.hub-splash-screen img { width: 10rem; height: 10rem; max-width: min(40vw, 10rem); max-height: min(40vw, 10rem); object-fit: contain; }
+@media (max-width: 767px) {
+  .site-header-brand { gap: .35rem; }
+  .site-header-brand > a:first-child { height: 2.3rem; }
+  .site-header-brand > a:first-child img { height: 2.15rem; max-width: min(7.2rem, 27vw); }
+  .site-header-brand .site-header-contact-icon { width: 2.3rem; height: 2.3rem; flex-basis: 2.3rem; }
+  .site-header-brand .site-header-contact-icon img { width: 1.85rem; height: 1.85rem; }
+  .hub-splash-screen img { width: 9rem; height: 9rem; max-width: min(45vw, 9rem); max-height: min(45vw, 9rem); }
+}
