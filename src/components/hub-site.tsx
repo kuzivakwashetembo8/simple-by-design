@@ -117,7 +117,7 @@ function SiteHeader({ menuOpen, onMenuToggle }: { menuOpen: boolean; onMenuToggl
     <header className="site-header sticky top-0 z-40 bg-white/95 backdrop-blur">
       <div className="site-container flex min-h-[4.75rem] items-center justify-between gap-4">
         <div className="site-header-brand">
-          <Link to="/" aria-label="Hair & Beauty Creative Hub home"><img src="/logo.jpg" alt="Hair & Beauty Creative Hub" /></Link>
+          <Link to="/" aria-label="Hair & Beauty Creative Hub home"><img src="/logo-for-background-no-header.png" alt="Hair & Beauty Creative Hub" /></Link>
           <a href={`mailto:${contact.email}`} aria-label={`Email ${contact.email}`} title="Email the Hub" className="site-header-contact-icon"><img src="/icons/gmail.png" alt="" aria-hidden="true" /></a>
           <a href={contact.whatsappHref} target="_blank" rel="noreferrer" aria-label={`WhatsApp ${contact.whatsapp}`} title="WhatsApp the Hub" className="site-header-contact-icon"><img src="/icons/whatsapp.png" alt="" aria-hidden="true" /></a>
         </div>
