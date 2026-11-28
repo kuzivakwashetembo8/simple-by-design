@@ -3151,3 +3151,34 @@ html:has(.hub-faq-conversation-page)::-webkit-scrollbar-thumb:hover { background
   .site-header-brand .site-header-contact-icon img { width: 1.85rem; height: 1.85rem; }
   .hub-splash-screen img { width: 9rem; height: 9rem; max-width: min(45vw, 9rem); max-height: min(45vw, 9rem); }
 }
+
+/* Refined logo proportions: restore clear brand presence without overpowering the contact icons. */
+.site-header-brand > a:first-child {
+  height: 2.8rem;
+}
+.site-header-brand > a:first-child img {
+  height: 2.65rem;
+  max-width: min(9.5rem, 30vw);
+}
+.hub-splash-screen img {
+  width: 13rem;
+  height: 13rem;
+  max-width: min(52vw, 13rem);
+  max-height: min(52vw, 13rem);
+}
+@media (max-width: 767px) {
+  .site-header-brand > a:first-child {
+    height: 2.5rem;
+  }
+  .site-header-brand > a:first-child img {
+    height: 2.4rem;
+    max-width: min(8rem, 29vw);
+  }
+  .hub-splash-screen img {
+    width: 11.5rem;
+    height: 11.5rem;
+    max-width: min(58vw, 11.5rem);
+    max-height: min(58vw, 11.5rem);
+  }
+}
+
